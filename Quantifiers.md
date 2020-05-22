@@ -72,6 +72,9 @@ Furthermore an `itself` operator can be introduced to express the bear sentence 
 
 `all(bear, itself(wash))`
 
+***
+### Discussion
+
 This second explanation took a bit more explanation, but it's all possible within the syntax of the language as it stands now. To accommodate the variable approach, we'd have to introduce sub-types to the language, which isn't computationally infeasible, but would lead to overhauling the visual design of the language, since the way type-compatibility is expressed is by color compatibility. Sub-typing would mean that some expressions accept a super-type like `e` while some only accept individual variables `e*`. But that would mean they'd have different colors, and then the super-type color wouldn't visually match the border color of all expressions it's supposed to accept.
 
 Additionally, it's unclear how easy it is for players to learn the variable approach versus the combinator approach; variables are more intuitive for those experienced with math or logic but maybe not for everyone who'd be playing the game. Furthermore, more words can be introduced to hide the structural complexity of lifted expressions, such as was indicated with the `coord` operator. It's an open question what makes the most sense to people. It may make sense to playtest each approach when the details are worked out.
