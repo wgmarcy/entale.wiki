@@ -60,7 +60,7 @@ From the order of application of inference rules, this is equivalent to the Brit
 
 `some(person, g(all(person), converse(loves)))`
 
-Notice, how I applied, `converse` in the second example. This is because the order in which arguments are applied to the relation changes as its scope precedence does, so we need to correct for the argument flip-flop with another combinator, `converse`, which applies to a relation, such that `converse(R, a, b)` holds just in case `R(b, a)` holds. (If three-place-relations or higher are introduced and we wish to quantify over each position, we'd need to have `shift` and `swap` operations to accomodate any argument arrangement.)
+Notice how I applied `converse` in the second example. This is because the order in which arguments are applied to the relation changes as its scope precedence does, so we need to correct for the argument flip-flop with another combinator, `converse`, which applies to a relation, such that `converse(R, a, b)` holds just in case `R(b, a)` holds. (If three-place-relations or higher are introduced and we wish to quantify over each position, we'd need to have `shift` and `swap` operations to accomodate any argument arrangement.)
 
 These constructions are a little confusing, at first, but they get easier to deal with over time. If that isn't enough, though, one can provide shorthand that hides applications of the lift operator. We introduce `coord` such that `coord(R, P, Q)` holds just in case `P(g(Q, R))` does. So the two readings then become
 
