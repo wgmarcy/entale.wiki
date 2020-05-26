@@ -1,1 +1,1 @@
-As of now, this wiki contains discussions about how to handle features of the game, especially the language and AI system. This is for reference while the issues are still relevant; once they are resolved, the wiki will simply document the features involved.
+As of now, this wiki contains discussions about how to handle features of the game, especially the language and AI system. This is for reference while the issues are still relevant; once they are resolved, the wiki will simply document them.
