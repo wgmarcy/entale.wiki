@@ -13,7 +13,7 @@ As an immediate result of this, the language of thought diverges in an important
 1. some mental symbols are not shared between all agents
 2. sentences in the mental state can't rely on context, but public-language expressions can, and often must, rely on context.
 
-This means that, when choosing what to say, the translation between mental and public language is more involved. Speech is a kind of action, and when there's a one-to-one connection between mental and spoken language, an agent can apply simple transformations from their goal and the sentence to utter. So, for example, if the goal is `believes(bill, red(clifford))` then the sentence that should be uttered is simply `assert(bill, clifford)`. When the goal is something like `believes(bill, red(#23#))`, things get trickier. There should be an inference rule, something along the lines of:
+This means that, when choosing what to say, the translation between mental and public language is more involved. Speech is a kind of action, and when there's a one-to-one connection between mental and spoken language, an agent can apply simple transformations from their goal and the sentence to utter. So, for example, if the goal is `believes(bill, red(clifford))` then the sentence that should be uttered is simply `assert(bill, red(clifford))`. When the goal is something like `believes(bill, red(#23#))`, things get trickier. There should be an inference rule, something along the lines of:
 
 `M |- attends_to(x, y, t); M |- says(self, assert(F(that)), t) => M |- believes(x, F(y))`
 
