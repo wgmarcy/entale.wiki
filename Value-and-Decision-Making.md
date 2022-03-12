@@ -17,7 +17,7 @@ Define _equivalence_ as follows:
 Define _proximate entailment_ as follows:
     A ||- B in M iff A |- B in M and there is no C !~ B in M s.t. A |- C in M and C |- B in M.
 
-Suppose, in the mental state M, A proximately entails B1, A proximately entails B2, ..., A proximately entails Bn. We want to determine the value for A. If value is defined for A, then we simply use it. Then we sum the value defined for all Bi, that is, the set of all propositions proximately entailed by A.
+Suppose, in the mental state M, A proximately entails B1, A proximately entails B2, ..., A proximately entails Bn. We want to determine the value for A. If value is defined for A, then we simply use it. If not, we sum the value defined for all Bi, that is, the set of all propositions proximately entailed by A.
 
 This value determination is recursive, so the values for all Bi will sum all Ci proximately entailed by Bi, etc. If there is no value defined for any proposition entailed by A, then the value contribution of A is presumed to be nil [neutral(A), (A ~ neutral), value(A) = 0].
 
