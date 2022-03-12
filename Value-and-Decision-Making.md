@@ -3,7 +3,7 @@ We're trying to talk about preferences, desires, value, utility, etc.
 
 These notions are only fully definable over partitions. So, you can define a preference ordering over a mutually exclusive and exhaustive set of outcomes.
 
-But, for us, the domain of preferences includes all possible outcomes. That means we'd have to define our preference ordering over the set of all possible worlds. This is infeasible/maybe impossible!
+But, for us, the domain of preferences includes all possible outcomes. That means we'd have to define our preference ordering over the set of all possible worlds. (We can think of a possible world as a maximally specific state description) This is infeasible/maybe impossible!
 
 So, we need a way of handling inclusive preferences, preferences/values/desires defined for propositions that contain more than one possible world. Consequently, the propositions can't always be exclusive.
 
